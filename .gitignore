@@ -1,0 +1,69 @@
+# Ignore common cache and temporary directories
+**/cache/
+**/tmp/
+**/__pycache__/
+**/node_modules/
+**/.cache/
+**/Cache/
+
+# Ignore log files
+**/*.log
+**/*log
+
+# Ignore large binary files and application data
+**/discord/Cache/
+**/discord/Code Cache/
+**/unityhub/
+**/YouTube Music/
+**/feishin/Cache/
+**/chromium/
+**/Electron/
+**/unity3d/
+**/Cursor/
+
+# Ignore sensitive configuration files
+**/dconf/
+**/pulse/
+**/ibus/
+**/procps/
+
+# Ignore backup files
+**/*.bak
+**/*.backup.*
+**/*~
+
+# Ignore editor specific files
+**/.vscode/
+**/*.swp
+**/*.swo
+**/*~
+
+# Ignore system specific files
+**/.DS_Store
+**/Thumbs.db
+
+# Ignore large theme and image caches
+**/gtk-3.0/
+**/gtk-4.0/
+**/styles/
+
+# Ignore temporary development files
+**/mango.backup.*/
+
+# But include important configuration files
+!**/fish/config.fish
+!**/hypr/hyprland.conf
+!**/kitty/kitty.conf
+!**/niri/config.kdl
+!**/fuzzel/fuzzel.ini
+!**/foot/foot.ini
+!**/kanshi/config
+!**/matugen/config.toml
+!**/yazi/config.toml
+!**/yazi/keymap.toml
+!**/yazi/theme.toml
+!**/quickshell/
+!**/dolphinrc
+!**/mimeapps.list
+!**/user-dirs.dirs
+!**/autostart/
